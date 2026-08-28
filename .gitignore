@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+functions/lib/
+functions/.env
+functions/.secret.local
+.firebase/
+*.log
+xcuserdata/
+DerivedData/
+.idea/
+*.xcuserstate
+apps/ios/TodoCreater.xcodeproj/xcuserdata/
+apps/ios/TodoCreater.xcodeproj/project.xcworkspace/xcuserdata/
+apps/ios/TodoCreater.xcworkspace

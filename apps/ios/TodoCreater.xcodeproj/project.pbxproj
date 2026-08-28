@@ -1,0 +1,426 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03BA36DFD3BC5BBAEEBF9AD3 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 9D896D2D162CA3A9DA91FA40 /* FirebaseFirestore */; };
+		072071F84A1298300740A4C7 /* TodoCreaterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 289A24C44D18C576AD03D5B6 /* TodoCreaterApp.swift */; };
+		39D02D296D711F8712876D31 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 9CDAA8A7B4033F005001EDA4 /* FirebaseAuth */; };
+		703EC9BE8C01375D806D1FB3 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12F2E8BBE51D6768222AFEC6 /* TodayView.swift */; };
+		72A6658B56AB0A30AD888B8A /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 26D7D69B21399E94C1A89933 /* FirebaseMessaging */; };
+		769E6565195543126DDA1B3E /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 14062022CC196C7204E40BE4 /* GoogleService-Info.plist */; };
+		883681445125C59393C91328 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AE928A35A559F29B64A0031 /* Models.swift */; };
+		9133C9802D7D976817842838 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8A0521F0DBBB080FE9065FD /* RootView.swift */; };
+		9DAD1A19185FB69AA20C2011 /* JST.swift in Sources */ = {isa = PBXBuildFile; fileRef = B777E395494845D8D5DE55DA /* JST.swift */; };
+		A62028A3E695A4EAB3BA0C12 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ED27EB4D7455794D9F825ED /* AuthViewModel.swift */; };
+		B31F6C0CE6D933A9B5857B1C /* TomorrowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8EC9FD7CE1DB6661514690A /* TomorrowView.swift */; };
+		B399F93F3FE2080C18E35844 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8471C22F83A4D3BFD28B1F07 /* Assets.xcassets */; };
+		B6FBEEB7C05407983C1EEBBC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18B377A03272068DEF70A73F /* AppDelegate.swift */; };
+		D820BEEB39ECF27D807CE44D /* FirebaseFunctions in Frameworks */ = {isa = PBXBuildFile; productRef = 75847C8A9F49446BA376CA73 /* FirebaseFunctions */; };
+		DBE44AAE1D80B5E8927290B3 /* SignInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0881C20353110EA2B3B7A3DA /* SignInView.swift */; };
+		FB429BCBB222CC19A3EDE3B6 /* DayStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1308699F6F13E54995BAFD46 /* DayStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0881C20353110EA2B3B7A3DA /* SignInView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInView.swift; sourceTree = "<group>"; };
+		12F2E8BBE51D6768222AFEC6 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		1308699F6F13E54995BAFD46 /* DayStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayStore.swift; sourceTree = "<group>"; };
+		14062022CC196C7204E40BE4 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		18B377A03272068DEF70A73F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		289A24C44D18C576AD03D5B6 /* TodoCreaterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoCreaterApp.swift; sourceTree = "<group>"; };
+		4AE928A35A559F29B64A0031 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		7767DABB2F711676583527B4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		7ED27EB4D7455794D9F825ED /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		840E491076A1F9DB38BF4C14 /* TodoCreater.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TodoCreater.entitlements; sourceTree = "<group>"; };
+		8471C22F83A4D3BFD28B1F07 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B777E395494845D8D5DE55DA /* JST.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JST.swift; sourceTree = "<group>"; };
+		E6BB3099918313975F1C44EE /* TodoCreater.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TodoCreater.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F8A0521F0DBBB080FE9065FD /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		F8EC9FD7CE1DB6661514690A /* TomorrowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TomorrowView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1596BD0BDA055720C2F18078 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39D02D296D711F8712876D31 /* FirebaseAuth in Frameworks */,
+				03BA36DFD3BC5BBAEEBF9AD3 /* FirebaseFirestore in Frameworks */,
+				D820BEEB39ECF27D807CE44D /* FirebaseFunctions in Frameworks */,
+				72A6658B56AB0A30AD888B8A /* FirebaseMessaging in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		94AA026DE58D11758AAEAE75 /* TodoCreater */ = {
+			isa = PBXGroup;
+			children = (
+				18B377A03272068DEF70A73F /* AppDelegate.swift */,
+				8471C22F83A4D3BFD28B1F07 /* Assets.xcassets */,
+				7ED27EB4D7455794D9F825ED /* AuthViewModel.swift */,
+				1308699F6F13E54995BAFD46 /* DayStore.swift */,
+				14062022CC196C7204E40BE4 /* GoogleService-Info.plist */,
+				7767DABB2F711676583527B4 /* Info.plist */,
+				B777E395494845D8D5DE55DA /* JST.swift */,
+				4AE928A35A559F29B64A0031 /* Models.swift */,
+				F8A0521F0DBBB080FE9065FD /* RootView.swift */,
+				0881C20353110EA2B3B7A3DA /* SignInView.swift */,
+				12F2E8BBE51D6768222AFEC6 /* TodayView.swift */,
+				840E491076A1F9DB38BF4C14 /* TodoCreater.entitlements */,
+				289A24C44D18C576AD03D5B6 /* TodoCreaterApp.swift */,
+				F8EC9FD7CE1DB6661514690A /* TomorrowView.swift */,
+			);
+			path = TodoCreater;
+			sourceTree = "<group>";
+		};
+		97A1C6E5217CC982D26BA338 = {
+			isa = PBXGroup;
+			children = (
+				94AA026DE58D11758AAEAE75 /* TodoCreater */,
+				ADC63693572B6A71B8891C77 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		ADC63693572B6A71B8891C77 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E6BB3099918313975F1C44EE /* TodoCreater.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BD6FFAAF23A47F867D1A5099 /* TodoCreater */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5E6CCE4A71D8DEB68D3205A3 /* Build configuration list for PBXNativeTarget "TodoCreater" */;
+			buildPhases = (
+				DF181D377831FF3770EE6097 /* Sources */,
+				D4EA26A19ABA3520C77F9751 /* Resources */,
+				1596BD0BDA055720C2F18078 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TodoCreater;
+			packageProductDependencies = (
+				9CDAA8A7B4033F005001EDA4 /* FirebaseAuth */,
+				9D896D2D162CA3A9DA91FA40 /* FirebaseFirestore */,
+				75847C8A9F49446BA376CA73 /* FirebaseFunctions */,
+				26D7D69B21399E94C1A89933 /* FirebaseMessaging */,
+			);
+			productName = TodoCreater;
+			productReference = E6BB3099918313975F1C44EE /* TodoCreater.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7E2A5D2B2DA2A5A480F9C24F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					BD6FFAAF23A47F867D1A5099 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = ED256E38E2B11D392B81E01D /* Build configuration list for PBXProject "TodoCreater" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 97A1C6E5217CC982D26BA338;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C8B6A113C4E6AE3758F8411B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = ADC63693572B6A71B8891C77 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BD6FFAAF23A47F867D1A5099 /* TodoCreater */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D4EA26A19ABA3520C77F9751 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B399F93F3FE2080C18E35844 /* Assets.xcassets in Resources */,
+				769E6565195543126DDA1B3E /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DF181D377831FF3770EE6097 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B6FBEEB7C05407983C1EEBBC /* AppDelegate.swift in Sources */,
+				A62028A3E695A4EAB3BA0C12 /* AuthViewModel.swift in Sources */,
+				FB429BCBB222CC19A3EDE3B6 /* DayStore.swift in Sources */,
+				9DAD1A19185FB69AA20C2011 /* JST.swift in Sources */,
+				883681445125C59393C91328 /* Models.swift in Sources */,
+				9133C9802D7D976817842838 /* RootView.swift in Sources */,
+				DBE44AAE1D80B5E8927290B3 /* SignInView.swift in Sources */,
+				703EC9BE8C01375D806D1FB3 /* TodayView.swift in Sources */,
+				072071F84A1298300740A4C7 /* TodoCreaterApp.swift in Sources */,
+				B31F6C0CE6D933A9B5857B1C /* TomorrowView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		03AE59BED4A8600B4BDB729B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_LANGUAGE = ja;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = TODOCreater;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				OTHER_LDFLAGS = "$(inherited) -ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = com.todocreater.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		50607A5F33163D68CD9A1C9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TodoCreater/TodoCreater.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = TodoCreater/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5CE00037993D123554FE7DF7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_LANGUAGE = ja;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = TODOCreater;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_LDFLAGS = "$(inherited) -ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = com.todocreater.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B37A44DEAA3E961B3709C54B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TodoCreater/TodoCreater.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = TodoCreater/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5E6CCE4A71D8DEB68D3205A3 /* Build configuration list for PBXNativeTarget "TodoCreater" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				50607A5F33163D68CD9A1C9A /* Debug */,
+				B37A44DEAA3E961B3709C54B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		ED256E38E2B11D392B81E01D /* Build configuration list for PBXProject "TodoCreater" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5CE00037993D123554FE7DF7 /* Debug */,
+				03AE59BED4A8600B4BDB729B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C8B6A113C4E6AE3758F8411B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.14.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		26D7D69B21399E94C1A89933 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C8B6A113C4E6AE3758F8411B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		75847C8A9F49446BA376CA73 /* FirebaseFunctions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C8B6A113C4E6AE3758F8411B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFunctions;
+		};
+		9CDAA8A7B4033F005001EDA4 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C8B6A113C4E6AE3758F8411B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		9D896D2D162CA3A9DA91FA40 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C8B6A113C4E6AE3758F8411B /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 7E2A5D2B2DA2A5A480F9C24F /* Project object */;
+}
